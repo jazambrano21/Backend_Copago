@@ -14,8 +14,9 @@ public class CorsConfig {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowCredentials(true);
         config.setAllowedOrigins(List.of(
-                "https://vercel.app",
+                "https://front-copago.vercel.app",
                 "https://*.vercel.app",
+                "https://vercel.app",
                 "http://localhost:3000"
         ));
         config.addAllowedHeader("*");
